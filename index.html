@@ -1,0 +1,715 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta
+    name="description"
+    content="WinterStyle is a student research survey exploring winter clothing preferences, shopping habits, and customer satisfaction."
+  />
+
+  <title>WinterStyle | Winter Clothing Research Survey</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar" id="home">
+
+    <a href="#home" class="logo">
+      <span class="snowflake">❄</span>
+
+      <span>
+        <strong>WinterStyle</strong>
+        <small>Stay Warm. Stay Stylish.</small>
+      </span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Research</a>
+      <a href="#categories">Categories</a>
+      <a href="#survey">Survey</a>
+      <a href="#results">Results</a>
+    </nav>
+
+    <a href="#survey" class="nav-button">
+      Participate Now →
+    </a>
+
+  </header>
+
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <span class="eyebrow">
+        WINTER 2026 · STUDENT RESEARCH PROJECT
+      </span>
+
+      <h1>
+        Discover Your<br>
+        Winter Style.
+      </h1>
+
+      <p>
+        What makes your winter wardrobe special?
+
+        Share your clothing preferences and shopping habits
+        to help us explore winter fashion trends and
+        understand consumer choices.
+      </p>
+
+      <div class="hero-actions">
+
+        <a href="#survey" class="primary-button">
+          Take the Survey <span>→</span>
+        </a>
+
+        <a href="#about" class="secondary-button">
+          Explore Research
+        </a>
+
+      </div>
+
+      <div class="hero-note">
+        ❄ Your opinion helps us understand winter fashion.
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= RESEARCH INTRODUCTION ================= -->
+  <section class="section research-section" id="about">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">ABOUT OUR STUDY</span>
+
+      <h2>Understanding Winter Clothing Choices</h2>
+
+      <p>
+        A descriptive research study about winter clothing
+        preferences, shopping behavior, and customer satisfaction.
+      </p>
+
+    </div>
+
+    <div class="research-grid">
+
+      <article class="research-card">
+
+        <span class="research-icon">🎯</span>
+
+        <h3>Research Purpose</h3>
+
+        <p>
+          To understand which winter clothing items people prefer
+          and what influences their shopping decisions.
+        </p>
+
+      </article>
+
+      <article class="research-card">
+
+        <span class="research-icon">📋</span>
+
+        <h3>Data Collection</h3>
+
+        <p>
+          Collect information through an online questionnaire
+          about age groups, clothing preferences, shopping habits,
+          spending, and satisfaction.
+        </p>
+
+      </article>
+
+      <article class="research-card">
+
+        <span class="research-icon">📊</span>
+
+        <h3>Data Analysis</h3>
+
+        <p>
+          Use charts, percentages, frequency distributions,
+          and average ratings to describe the collected responses.
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="research-note">
+
+      <strong>Who can participate?</strong>
+
+      <p>
+        Anyone interested in winter clothing and shopping.
+        Participation is voluntary and should take approximately
+        3–5 minutes.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= CATEGORY SECTION ================= -->
+  <section class="categories section" id="categories">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">EXPLORE WINTER FASHION</span>
+
+      <h2>Winter Clothing Categories</h2>
+
+      <p>
+        From comfortable sweaters to warm winter coats,
+        explore popular winter clothing styles.
+      </p>
+
+    </div>
+
+    <div class="category-grid">
+
+      <article class="category-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1544923246-77307dd654cb?w=700"
+          alt="Winter jacket"
+          loading="lazy"
+        >
+
+        <h3>Winter Jackets</h3>
+
+        <p>
+          Comfortable outerwear for cold winter days.
+        </p>
+
+      </article>
+
+      <article class="category-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700"
+          alt="Warm winter sweater"
+          loading="lazy"
+        >
+
+        <h3>Cozy Sweaters</h3>
+
+        <p>
+          Soft and warm clothing for everyday comfort.
+        </p>
+
+      </article>
+
+      <article class="category-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=700"
+          alt="Fashionable winter coat"
+          loading="lazy"
+        >
+
+        <h3>Winter Coats</h3>
+
+        <p>
+          Stylish coats that provide warmth and protection.
+        </p>
+
+      </article>
+
+      <article class="category-card">
+
+        <img
+          src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700"
+          alt="Winter fashion clothing"
+          loading="lazy"
+        >
+
+        <h3>Winter Fashion</h3>
+
+        <p>
+          Discover different styles and seasonal outfits.
+        </p>
+
+      </article>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= SURVEY SECTION ================= -->
+  <section class="survey-section section" id="survey">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">SHARE YOUR EXPERIENCE</span>
+
+      <h2>Winter Clothing Preference Survey</h2>
+
+      <p>
+        Help us understand winter clothing preferences
+        by answering the following questions.
+      </p>
+
+    </div>
+
+    <div class="survey-layout">
+
+      <!-- QUESTIONNAIRE -->
+      <div class="survey-card">
+
+        <div class="survey-top">
+
+          <div>
+
+            <h3>❄ Your Winter Preferences</h3>
+
+            <p>
+              Please answer each question honestly.
+            </p>
+
+          </div>
+
+          <span id="question-count">
+            Question 1 of 12
+          </span>
+
+        </div>
+
+
+        <!-- PROGRESS BAR -->
+        <div
+          class="progress-track"
+          role="progressbar"
+          aria-label="Survey progress"
+          aria-valuemin="0"
+          aria-valuemax="12"
+          aria-valuenow="1"
+        >
+          <div id="progress-bar"></div>
+        </div>
+
+
+        <!-- SURVEY FORM -->
+        <form id="survey-form">
+
+          <div id="question-container"></div>
+
+          <div class="survey-buttons">
+
+            <button
+              type="button"
+              id="previous-btn"
+              class="secondary-button"
+            >
+              ← Previous
+            </button>
+
+            <button
+              type="button"
+              id="next-btn"
+              class="primary-button"
+            >
+              Next Question →
+            </button>
+
+            <button
+              type="submit"
+              id="submit-btn"
+              class="primary-button hidden"
+            >
+              Submit Survey ✓
+            </button>
+
+          </div>
+
+        </form>
+
+        <p
+          id="survey-message"
+          class="message"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+      </div>
+
+
+      <!-- SURVEY INFORMATION -->
+      <aside class="survey-sidebar">
+
+        <img
+          src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700"
+          alt="Warm winter clothing collection"
+          loading="lazy"
+        >
+
+        <div class="sidebar-content">
+
+          <span class="eyebrow">BE PART OF OUR STUDY</span>
+
+          <h3>About This Survey</h3>
+
+          <p>
+            This research explores winter clothing preferences,
+            shopping habits, spending patterns, and customer
+            satisfaction.
+          </p>
+
+          <div class="sidebar-detail">
+            <span>⏱</span>
+            Takes approximately 3–5 minutes
+          </div>
+
+          <div class="sidebar-detail">
+            <span>📋</span>
+            12 research questions
+          </div>
+
+          <div class="sidebar-detail">
+            <span>📊</span>
+            Responses used for statistical analysis
+          </div>
+
+          <div class="sidebar-detail">
+            <span>🔒</span>
+            Participation is voluntary
+          </div>
+
+          <div class="privacy-note">
+
+            <strong>Privacy Notice</strong>
+
+            <p>
+              Please do not enter personal identifying information.
+              Your answers are collected for educational research.
+            </p>
+
+          </div>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= THANK YOU SECTION ================= -->
+  <section class="section thank-you-section" id="thank-you">
+
+    <div class="thank-you-card">
+
+      <span class="thank-you-icon">❄</span>
+
+      <span class="eyebrow">SURVEY COMPLETED</span>
+
+      <h2>Thank You for Participating!</h2>
+
+      <p>
+        Your response helps us better understand winter clothing
+        preferences and shopping habits.
+      </p>
+
+      <a href="#results" class="primary-button">
+        Explore Survey Results →
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= RESULTS DASHBOARD ================= -->
+  <section class="results-section section" id="results">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">DATA ANALYSIS & FINDINGS</span>
+
+      <h2>WinterStyle Research Dashboard</h2>
+
+      <p>
+        Explore descriptive statistics and visualizations
+        based on the collected survey responses.
+      </p>
+
+    </div>
+
+
+    <!-- DASHBOARD ACTIONS -->
+    <div class="dashboard-actions">
+
+      <button
+        class="secondary-button"
+        id="refresh-btn"
+        type="button"
+      >
+        ↻ Refresh Results
+      </button>
+
+      <button
+        class="primary-button"
+        id="export-btn"
+        type="button"
+      >
+        ↓ Download Dataset (CSV)
+      </button>
+
+    </div>
+
+
+    <!-- STATISTICS -->
+    <div class="stats-grid">
+
+      <div class="stat-card">
+
+        <span class="stat-icon">👥</span>
+
+        <p>Total Participants</p>
+
+        <h3 id="total-responses">0</h3>
+
+      </div>
+
+      <div class="stat-card">
+
+        <span class="stat-icon">🧥</span>
+
+        <p>Most Preferred Clothing</p>
+
+        <h3 id="popular-clothing">—</h3>
+
+      </div>
+
+      <div class="stat-card">
+
+        <span class="stat-icon">🛍️</span>
+
+        <p>Online Shoppers</p>
+
+        <h3 id="online-shoppers">0%</h3>
+
+      </div>
+
+      <div class="stat-card">
+
+        <span class="stat-icon">⭐</span>
+
+        <p>Average Satisfaction</p>
+
+        <h3 id="average-rating">0 / 5</h3>
+
+      </div>
+
+    </div>
+
+
+    <!-- CHARTS -->
+    <div class="charts-grid">
+
+      <!-- CLOTHING CHART -->
+      <div class="chart-card">
+
+        <h3>Most Preferred Winter Clothing</h3>
+
+        <p>
+          Distribution of participants' clothing preferences.
+        </p>
+
+        <canvas
+          id="clothingChart"
+          aria-label="Chart showing preferred winter clothing"
+          role="img"
+        ></canvas>
+
+      </div>
+
+
+      <!-- FREQUENCY CHART -->
+      <div class="chart-card">
+
+        <h3>Winter Shopping Frequency</h3>
+
+        <p>
+          How frequently participants purchase winter clothes.
+        </p>
+
+        <canvas
+          id="frequencyChart"
+          aria-label="Chart showing winter shopping frequency"
+          role="img"
+        ></canvas>
+
+      </div>
+
+
+      <!-- PLATFORM CHART -->
+      <div class="chart-card">
+
+        <h3>Preferred Shopping Platform</h3>
+
+        <p>
+          Where participants usually shop for winter clothing.
+        </p>
+
+        <canvas
+          id="platformChart"
+          aria-label="Chart showing preferred shopping platforms"
+          role="img"
+        ></canvas>
+
+      </div>
+
+
+      <!-- BUDGET CHART -->
+      <div class="chart-card">
+
+        <h3>Winter Clothing Budget (KRW)</h3>
+
+        <p>
+          How much participants spend on winter clothing per season.
+          All amounts are displayed in Korean Won (₩).
+        </p>
+
+        <canvas
+          id="budgetChart"
+          aria-label="Chart showing winter clothing budgets in Korean Won"
+          role="img"
+        ></canvas>
+
+      </div>
+
+    </div>
+
+
+    <!-- RESPONSE TABLE -->
+    <div class="responses-card">
+
+      <div class="responses-heading">
+
+        <div>
+
+          <h3>Recent Survey Responses</h3>
+
+          <p>
+            A summary of the latest submitted questionnaire responses.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+
+            <tr>
+              <th>Date</th>
+              <th>Age</th>
+              <th>Clothing</th>
+              <th>Platform</th>
+              <th>Budget (KRW)</th>
+              <th>Rating</th>
+            </tr>
+
+          </thead>
+
+          <tbody id="responses-table">
+
+            <tr>
+
+              <td colspan="6" class="empty-row">
+                No responses yet. Complete the survey to see results.
+              </td>
+
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </div>
+
+
+    <!-- DATASET INFORMATION -->
+    <div class="dataset-note">
+
+      <span>📊</span>
+
+      <div>
+
+        <strong>About the Dataset</strong>
+
+        <p>
+          Survey responses are summarized using descriptive statistics.
+          Download the CSV file to explore the collected data
+          in Excel or other data analysis tools.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+
+    <div class="footer-brand">
+
+      <span>❄</span>
+
+      <strong>WinterStyle</strong>
+
+    </div>
+
+    <p>Stay Warm. Stay Stylish.</p>
+
+    <small>
+      A Student Descriptive Research Project · 2026
+    </small>
+
+    <small>
+      Winter Clothing Preferences & Shopping Habits
+    </small>
+
+  </footer>
+
+</body>
+</html>
